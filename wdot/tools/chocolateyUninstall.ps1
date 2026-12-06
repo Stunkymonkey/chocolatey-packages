@@ -1,5 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$installationDir = "$(Get-ToolsLocation)"
+$installationDir = Join-Path "$(Get-ToolsLocation)" 'wdot'
 
-Get-ChildItem "$installationDir/wdot" -Directory | Remove-Item -Recurse -Force
+Uninstall-BinFile -Name 'WDOT'
+
+if (Test-Path $installationDir) {
+  Remove-Item $installationDir -Recurse -Force
+}

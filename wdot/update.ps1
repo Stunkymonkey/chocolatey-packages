@@ -7,7 +7,6 @@ function global:au_SearchReplace {
         ".\tools\chocolateyInstall.ps1" = @{
             "(?i)(^\s*Url\s*=\s*)'[^']*'"              = "`$1'$($Latest.URL32)'"
             "(?i)(^\s*Checksum\s*=\s*)'[^']*'"         = "`$1'$($Latest.Checksum32)'"
-            "(?i)(^\s*PSFileFullPath\s*=\s*)`"[^']*`"" = "`$1`"`$installationDir\wdot\Windows-Desktop-Optimization-Tool-$($Latest.Version)\Windows_Optimization.ps1`""
         }
     }
 }
