@@ -3,8 +3,8 @@
 $packageArgs = @{
   PackageName            = 'freelens'
   FileType               = 'msi'
-  Url64bit               = 'https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-amd64.msi'
-  Checksum64             = 'f054f361a6b125eedc1780140af3b4456536b1ceef4d3f8888e1ffa23d0cefdd'
+  Url64bit               = 'https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-amd64.msi'
+  Checksum64             = '877dcb9e89ec59d6878842b7875baa3192c42be8a0e71c03bad56b757bc62db3'
   ChecksumType64         = 'sha256'
   SilentArgs             = 'ALLUSERS=1 /qn'
   ValidExitCodes         = @(0)
